@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Cafe and Racing</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Racing+Sans+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="about.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar section-content">
+        <a href="index.html" class="nav-logo">
+            <h2 class="logo-text">Cafe and Racing</h2>
+        </a>
+
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="about-section">
+
+    <div class="about-container">
+
+        <img
+            src="images/ferrari.png"
+            alt="Ferrari Racing"
+            id="gameTrigger"
+        >
+
+        <div class="about-content">
+            <h1>ABOUT US</h1>
+            <div class="about-card">
+
+                <p>
+                    Cafe and Racing combines the excitement of motorsports with the comfort of premium coffee culture. Inspired by Formula 1 racing, our cafe creates a unique environment where speed lovers and coffee enthusiasts can relax, watch races, and enjoy handcrafted drinks.
+                </p>
+
+            </div>
+
+            <div class="about-card">
+
+                <p>
+                    From intense espresso shots to refreshing frappes, every drink is made to fuel your passion and energy. Whether you're here for the adrenaline or the aroma, Cafe and Racing delivers an unforgettable experience.
+                </p>
+
+            </div>
+
+            <div class="about-stats">
+                <div class="stat-box">
+                    <h2>30+</h2>
+                    <span>Special Drinks and Desserts</span>
+                </div>
+
+                <div class="stat-box">
+                    <h2>Engaging</h2>
+                    <span>Games and Entertainment</span>
+                </div>
+
+                <div class="stat-box">
+                    <h2>100%</h2>
+                    <span>Racing Vibes</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- MINI GAME MODAL -->
+
+<div id="gameModal" class="game-modal">
+
+    <div class="game-box">
+
+        <button id="closeGame">X</button>
+
+        <canvas
+            id="gameCanvas"
+            width="300"
+            height="450"
+        ></canvas>
+
+    </div>
+
+</div>
+
+<footer class="footer">
+
+    <p>
+        © 2026 Cafe and Racing | Built for Speed & Coffee Lovers
+    </p>
+
+</footer>
+
+<script src="about.js"></script>
+</body>
+</html>

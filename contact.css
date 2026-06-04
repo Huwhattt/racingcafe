@@ -1,0 +1,345 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg-color: #111111;
+    --card-color: #1e1e1e;
+    --primary-color: #e60000;
+    --text-main: #ffffff;
+    --text-muted: #cccccc;
+
+    --font-heading: "Racing Sans One", sans-serif;
+    --font-body: "Montserrat", sans-serif;
+}
+
+body {
+    position: relative;
+    color: var(--text-main);
+    font-family: var(--font-body);
+
+    background-image: url('images/contactbg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+body::before {
+    content: "";
+
+    position: fixed;
+    inset: 0;
+
+    background: inherit;
+
+    filter: blur(8px);
+    transform: scale(1.05);
+
+    z-index: -1;
+}
+
+header {
+    background: black;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 3px 10px rgba(230, 0, 0, 0.4);
+}
+
+.section-content {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px 40px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-text {
+    color: white;
+    font-family: var(--font-heading);
+    font-size: 2rem;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    transition: 0.3s ease;
+    font-weight: 500;
+}
+
+.nav-menu a:hover,
+.nav-menu .active {
+    background: var(--primary-color);
+}
+
+/* CONTACT SECTION */
+
+/* Replaces your old .contact-section block */
+.contact-section {
+    min-height: calc(100vh - 80px);
+    display: flex;
+    align-items: center;
+    padding: 40px 20px 60px; /* Uniform padding */
+}
+
+.contact-container {
+    max-width: 1200px;
+    width: 100%;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+/* LEFT SIDE */
+
+.contact-info h1 {
+    font-size: 4rem;
+    color: var(--primary-color);
+    font-family: var(--font-heading);
+    margin-bottom: 20px;
+}
+
+
+
+.info-box {
+    background: var(--card-color);
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+
+    border-left: 4px solid var(--primary-color);
+
+    transition: 0.3s ease;
+}
+
+.info-box:hover {
+    transform: translateX(8px);
+}
+
+.info-box h3 {
+    margin-bottom: 10px;
+    color: var(--primary-color);
+}
+
+/* SOCIAL LINKS */
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.social-links a {
+    text-decoration: none;
+    color: white;
+    background: var(--card-color);
+
+    padding: 12px 20px;
+    border-radius: 8px;
+
+    transition: 0.3s ease;
+}
+
+.social-links a:hover {
+    background: #b30000;
+    transform: translateY(-4px);
+}
+
+/* FORM */
+
+.contact-form {
+    background: var(--card-color);
+
+    padding: 40px;
+    border-radius: 20px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 15px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: #2b2b2b;
+    color: white;
+
+    font-size: 1rem;
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border: 2px solid var(--primary-color);
+}
+
+.contact-form button {
+    padding: 15px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: var(--primary-color);
+    color: white;
+
+    font-size: 1rem;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.contact-form button:hover {
+    background: #b30000;
+    transform: translateY(-3px);
+}
+
+/* FOOTER */
+
+.footer {
+    background: black;
+    text-align: center;
+    padding: 20px;
+    border-top: 2px solid var(--primary-color);
+}
+
+.footer p {
+    color: var(--text-muted);
+}
+
+/* =========================
+   TABLET RESPONSIVE (max-width: 992px)
+========================= */
+@media (max-width: 992px) {
+    .section-content {
+        padding: 20px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .nav-menu a {
+        padding: 10px 14px;
+        font-size: 0.95rem;
+    }
+
+    .logo-text {
+        font-size: 1.7rem;
+    }
+
+    /* Seamless grid-to-single-column transition */
+    .contact-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        max-width: 700px; /* Keeps the form from stretching too wide on tablets */
+    }
+
+    .contact-info h1 {
+        font-size: 3rem;
+        text-align: center;
+    }
+}
+
+/* =========================
+   MOBILE RESPONSIVE (max-width: 768px)
+========================= */
+@media (max-width: 768px) {
+    header {
+        position: relative; /* Prevents fixed header from overlapping content on small screens */
+        box-shadow: 0 3px 10px rgba(230, 0, 0, 0.2);
+    }
+
+    .navbar {
+        padding: 15px 10px;
+    }
+
+    .logo-text {
+        font-size: 1.5rem;
+        text-align: center;
+    }
+
+    .nav-menu {
+        width: 100%;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .nav-menu a {
+        font-size: 0.8rem;
+        padding: 8px 10px;
+    }
+
+    /* Fixed top padding since header isn't floating anymore */
+    .contact-section {
+        padding: 40px 20px 60px;
+        min-height: auto; 
+    }
+
+    .contact-info h1 {
+        font-size: 2.5rem;
+        text-align: center;
+    }
+
+    /* Prevent text or input fields from spilling out of the screen */
+    .contact-form {
+        padding: 20px;
+        width: 100%;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        width: 100%; /* Total compatibility fallback */
+    }
+
+    /* Formats your social links into a perfectly adapting grid */
+    .social-links {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+        gap: 10px;
+        width: 100%;
+    }
+
+    .social-links a {
+        padding: 10px 5px;
+        font-size: 0.85rem;
+        text-align: center;
+    }
+
+    .footer {
+        padding: 15px;
+        font-size: 0.85rem;
+    }
+}
